@@ -4,7 +4,7 @@
 
 1) unzip standalone DAT package to Appache web root
   - or -
-1) clone StandaloneDat Repo from http://git.calidev.org/Elmer/A2J-DAT
+1) clone StandaloneDat Repo from https://github.com/CCALI/A2JDAT
 2) `cd` to the new directory
 3) `npm install`  -- install main dependancies
 4) `cd js`
