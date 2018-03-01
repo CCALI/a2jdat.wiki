@@ -55,7 +55,7 @@ To install correct version of wkhtmltopdf (as root user).
 5) `npm install bootstrap`  -- install bootstrap styles
 6) `cd` back to DAT parent directory, `cd ..`
 
-7) currently need a `config.json` file in web root TODO: remove this requirement for DAT
+7) need a `config.json` file in web root
 
 7) `npm run build`
 8) `npm run build:server`
@@ -64,24 +64,9 @@ To install correct version of wkhtmltopdf (as root user).
 default Node port is 3000, but can be updated in `bin/www` or overwritten by setting
 `process.env.PORT` to the desired port.
 
-`src/util/paths.js` may need to be updated to reflect absolute path for `guides` root folder so that
-fileDataURL and templateURL relative paths like `fileDataUrl: '../guides/58bf2864ca3e1-simpletemplate/'`
-work as expected.
-This assumes a master `guides` folder with a nested structure matching this style:
-guides/guide/files    example: `guides/Guide736/Guide.xml`
-
-  -- or if using user login/auth --
-
-guides/user/guide/files    example: `guides/user/Guide736/Guide.xml`
-
-  /**
-   * @function paths.getViewerPath
-   * @parent paths
-   * @return {String} Absolute path to the viewer app folder
-   */
-  getViewerPath() {
-    return path.join(__dirname, '..', '..', '../a2j-viewer/viewer');
-  },
+Set or add the path to the standalone A2J Viewer and WkHtmlToPdf in your `config.json` file:
+`"WKHTMLTOPDF_PATH": "/usr/local/bin/wkhtmltopdf",
+"VIEWER_PATH": "/Users/mitchel/Sites/a2j-viewer/viewer"`
 
 TODO:
   -- PM2 setup and cheatsheet to start/stop/restart node gracefully
