@@ -66,6 +66,7 @@ default Node port is 3000, but can be updated in `bin/www` or overwritten by set
 
 Set or add the path to the standalone A2J Viewer and WkHtmlToPdf in your `config.json` file:
 `"WKHTMLTOPDF_PATH": "/usr/local/bin/wkhtmltopdf",
+
 "VIEWER_PATH": "/Users/mitchel/Sites/a2j-viewer/viewer"`
 
 TODO:
